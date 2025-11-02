@@ -1,0 +1,7 @@
+{
+  "name": "Orodi Transcribe",
+  "description": "An intelligent transcription platform that converts recorded interviews into clean, well-formatted transcripts. The system automatically detects speakers, follows a set questionnaire, and only includes relevant responses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
